@@ -1,17 +1,16 @@
-﻿# Dispatch Radio
+# Dispatch Radio
 
-نسخة ويندوز جاهزة. نزّلها وثبّتها. الواجهة بالعربي السعودي.
+نسخة ويندوز جاهزة. نزّل ملف التثبيت وثبّته. الواجهة بالعربي السعودي.
 
 الكود المصدري مو هنا. هالصفحة للتحميل والتثبيت بس.
 
 ## التحميل
 
-من [آخر إصدار](https://github.com/INTJ2k/Dispatch-Radio/releases/latest):
+من [آخر إصدار](https://github.com/INTJ2k/Dispatch-Radio/releases/latest) نزّل:
 
-| الملف | وش فيه |
-|---|---|
-| `Dispatch Radio-Setup-0.3.0-x64.exe` | مثبّت ويندوز. هذا اللي تبيه |
-| `Dispatch Radio-0.3.0-windows-x64.zip` | نسخة محمولة. فك الضغط وشغّل `Dispatch Radio.exe` |
+`Dispatch Radio-Setup-0.3.0-x64.exe`
+
+هذا ملف التثبيت الوحيد.
 
 ## التثبيت
 
