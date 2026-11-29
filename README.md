@@ -8,7 +8,7 @@
 
 من [آخر إصدار](https://github.com/INTJ2k/Dispatch-Radio/releases/latest) نزّل:
 
-`Dispatch Radio-Setup-0.3.0-x64.exe`
+`Dispatch Radio-Setup-0.3.1-x64.exe`
 
 هذا ملف التثبيت الوحيد.
 
